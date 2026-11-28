@@ -14,9 +14,23 @@ dns:
   fallback:
   - https://dns.alidns.com/dns-query
 proxies:
+- name: US 🇺🇸 | @Raydikalx | FC15CE
+  type: vmess
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: US 🇺🇸 | @Raydikalx | 4D7399
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: United
   type: ss
-  server: 173.244.56.9
+  server: 173.244.56.6
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
@@ -26,33 +40,38 @@ proxies:
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
-- name: US 🇺🇸 | @Raydikalx | A1A1BE
+- name: US 🇺🇸 | @Raydikalx | 7DA3D8
   type: vmess
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
   tls: true
+  servername: guanwang.awsno.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | E7611E
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: CA 🇨🇦 | @Raydikalx | 91E816
   type: vmess
-  server: 38.22.17.251
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
+  - US 🇺🇸 | @Raydikalx | FC15CE
+  - US 🇺🇸 | @Raydikalx | 4D7399
   - United
   - 🇺🇸_美国 (13)
-  - US 🇺🇸 | @Raydikalx | A1A1BE
-  - US 🇺🇸 | @Raydikalx | E7611E
+  - US 🇺🇸 | @Raydikalx | 7DA3D8
+  - CA 🇨🇦 | @Raydikalx | 91E816
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
