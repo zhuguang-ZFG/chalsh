@@ -15,20 +15,29 @@ dns:
   - https://dns.alidns.com/dns-query
 proxies:
 - name: United
-  type: vless
-  server: 15.204.97.195
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
-- name: US 🇺🇸 | @Raydikalx | 375870
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: 🇺🇸_美国 (13)
+  type: ss
+  server: 37.19.198.244
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: US 🇺🇸 | @Raydikalx | A1A1BE
   type: vmess
-  server: 142.202.48.87
+  server: 162.251.62.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | E7611E
+  type: vmess
+  server: 38.22.17.251
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,32 +45,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇺🇸_美国 (2)
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-- name: 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 15ms
-  type: vless
-  server: 15.204.97.197
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
   - United
-  - US 🇺🇸 | @Raydikalx | 375870
-  - 🇺🇸_美国 (2)
-  - 🆔surfboardv2ray 🔒 VL-TCP- ❔ XX 15ms
+  - 🇺🇸_美国 (13)
+  - US 🇺🇸 | @Raydikalx | A1A1BE
+  - US 🇺🇸 | @Raydikalx | E7611E
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
