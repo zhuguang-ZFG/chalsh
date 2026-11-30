@@ -14,80 +14,57 @@ dns:
   fallback:
   - https://dns.alidns.com/dns-query
 proxies:
-- name: 🇺🇸_美国 (37)
-  type: ss
-  server: 198.98.53.130
-  port: 443
-  password: eDfN7SODQceIOmIAbtJJtK
-  cipher: chacha20-ietf-poly1305
-- name: CA 🇨🇦 | @Raydikalx | 618C2B
+- name: CA 🇨🇦 | @Raydikalx | BE6BD0
   type: vmess
-  server: www.shopify.com
+  server: nomino.11hi8itbaf.workers.dev
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
   cipher: auto
   tls: true
-  servername: guanwang.awsno.com
+  servername: nomino.11hi8itbaf.workers.dev
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8
+    path: /guanwang.awsno.com/hls/cctv5phd.m3u8
     headers:
-      Host: guanwang.awsno.com
-- name: US 🇺🇸 | @Raydikalx | 2314F7
-  type: vmess
-  server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 9CAC3B
-  type: vmess
-  server: 169.197.142.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: <nil>
-  skip-cert-verify: true
-- name: 🇨🇦_加拿大 (3)
-  type: ss
-  server: 134.195.198.163
+      Host: nomino.11hi8itbaf.workers.dev
+- name: Germany
+  type: vless
+  server: 169.40.42.89
   port: 443
-  password: PmCqK98WqhSC
-  cipher: chacha20-ietf-poly1305
-- name: US 🇺🇸 | @Raydikalx | F55BCB
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- name: US 🇺🇸 | @Raydikalx | 674BDB
   type: vmess
-  server: 167.88.63.39
+  server: 38.128.66.249
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
-  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: 🇺🇸_美国 (43)
-  type: ss
-  server: 37.19.198.160
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
+- name: US 🇺🇸 | @Raydikalx | BEE56B
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸_美国 (37)
-  - CA 🇨🇦 | @Raydikalx | 618C2B
-  - US 🇺🇸 | @Raydikalx | 2314F7
-  - US 🇺🇸 | @Raydikalx | 9CAC3B
-  - 🇨🇦_加拿大 (3)
-  - US 🇺🇸 | @Raydikalx | F55BCB
-  - 🇺🇸_美国 (43)
+  - CA 🇨🇦 | @Raydikalx | BE6BD0
+  - Germany
+  - US 🇺🇸 | @Raydikalx | 674BDB
+  - US 🇺🇸 | @Raydikalx | BEE56B
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
