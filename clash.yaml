@@ -14,55 +14,28 @@ dns:
   fallback:
   - https://dns.alidns.com/dns-query
 proxies:
-- name: US 🇺🇸 | @Raydikalx | FC15CE
+- name: US 🇺🇸 | @Raydikalx | 1203A7
   type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 167.88.63.99
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-- name: US 🇺🇸 | @Raydikalx | F2AB3B
+  tls: true
+  servername: 167.88.63.99
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | 1B677E
   type: vmess
-  server: 172.232.173.175
-  port: 8881
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-  alterId: 0
-  cipher: auto
-  network: ws
-- name: US 🇺🇸 | @Raydikalx | 35CF84
-  type: vmess
-  server: 38.22.17.89
+  server: 38.64.138.187
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 937839
+- name: US 🇺🇸 | @Raydikalx | D57224
   type: vmess
-  server: v53.emfast.top
-  port: 8881
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-  alterId: 0
-  cipher: auto
-  network: ws
-- name: '@FarazV2ray'
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: US 🇺🇸 | @Raydikalx | 978E21
-  type: vmess
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-- name: US 🇺🇸 | @Raydikalx | 1541BE
-  type: vmess
-  server: 162.251.61.46
+  server: 172.111.38.246
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,27 +43,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 4568F0
-  type: vmess
-  server: 66.163.125.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - US 🇺🇸 | @Raydikalx | FC15CE
-  - US 🇺🇸 | @Raydikalx | F2AB3B
-  - US 🇺🇸 | @Raydikalx | 35CF84
-  - US 🇺🇸 | @Raydikalx | 937839
-  - '@FarazV2ray'
-  - US 🇺🇸 | @Raydikalx | 978E21
-  - US 🇺🇸 | @Raydikalx | 1541BE
-  - US 🇺🇸 | @Raydikalx | 4568F0
+  - US 🇺🇸 | @Raydikalx | 1203A7
+  - US 🇺🇸 | @Raydikalx | 1B677E
+  - US 🇺🇸 | @Raydikalx | D57224
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
