@@ -14,9 +14,19 @@ dns:
   fallback:
   - https://dns.alidns.com/dns-query
 proxies:
-- name: US 🇺🇸 | @Raydikalx | 1EC63A
+- name: US 🇺🇸 | @Raydikalx | A62EFE
   type: vmess
-  server: 173.232.182.17
+  server: 45.43.206.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: none
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA 🇨🇦 | @Raydikalx | DE91FB
+  type: vmess
+  server: 178.93.212.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -24,64 +34,54 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 977030
+- name: CA 🇨🇦 | @Raydikalx | 491775
   type: vmess
-  server: 173.232.182.15
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | 53A4E5
+  type: vmess
+  server: 67.220.95.24
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA 🇨🇦 | @Raydikalx | 82D4EF
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | 8FBB0C
+  type: vmess
+  server: 173.232.182.123
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
-  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA 🇨🇦 | @Raydikalx | B0999D
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | E221C8
-  type: vmess
-  server: 185.242.5.234
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 16C9D1
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | C43F8F
+- name: US 🇺🇸 | @Raydikalx | 964397
   type: vmess
   server: 84.17.41.2
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: US 🇺🇸 | @Raydikalx | 08B566
+- name: US 🇺🇸 | @Raydikalx | 497A34
   type: vmess
-  server: 162.251.61.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | A4CB7B
-  type: vmess
-  server: 68.67.199.240
+  server: 173.232.182.132
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -89,7 +89,26 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: GB 🇬🇧 | @Raydikalx | FA39A1
+- name: US 🇺🇸 | @Raydikalx | 9DD527
+  type: vmess
+  server: 67.220.95.246
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA 🇨🇦 | @Raydikalx | 042562
+  type: vmess
+  server: 178.93.212.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+- name: GB 🇬🇧 | @Raydikalx | 890220
   type: vmess
   server: 176.126.194.24
   port: 11371
@@ -99,57 +118,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | FC978E
+- name: GB 🇬🇧 | @Raydikalx | 84D27D
   type: vmess
-  server: 38.64.138.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 6567EC
-  type: vmess
-  server: 23.157.40.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 3FE928
-  type: vmess
-  server: 62.169.132.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 1CDED2
-  type: vmess
-  server: 45.43.206.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 216301
-  type: vmess
-  server: 173.232.182.159
+  server: 185.122.130.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA 🇨🇦 | @Raydikalx | 9D03F4
+- name: US 🇺🇸 | @Raydikalx | E396D4
   type: vmess
-  server: 178.93.212.134
+  server: 173.232.182.152
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -157,18 +138,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: CA 🇨🇦 | @Raydikalx | 3ADBBD
+- name: US 🇺🇸 | @Raydikalx | 3145D2
   type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 2DCB95
-  type: vmess
-  server: 208.110.83.234
+  server: 185.204.92.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -176,9 +148,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 9EC9B4
+- name: US 🇺🇸 | @Raydikalx | 58F63F
   type: vmess
-  server: 45.43.192.89
+  server: 148.72.132.151
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -186,61 +158,82 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 57B4E8
+- name: US 🇺🇸 | @Raydikalx | F15BB7
   type: vmess
-  server: 45.43.206.89
+  server: 38.64.138.149
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | AFB3C9
+- name: US 🇺🇸 | @Raydikalx | 6FB0E6
   type: vmess
-  server: 173.232.182.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | C45143
-  type: vmess
-  server: 216.122.186.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | F2583B
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: CA 🇨🇦 | @Raydikalx | 4179ED
-  type: vmess
-  server: 178.93.212.96
+  server: 216.122.186.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 9F829F
+- name: GB 🇬🇧 | @Raydikalx | 4522CA
   type: vmess
-  server: 38.91.107.49
+  server: 176.126.194.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 176.126.194.42
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | 1F0ADD
+  type: vmess
+  server: 50.3.39.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA 🇨🇦 | @Raydikalx | 70CFC2
+  type: vmess
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: US 🇺🇸 | @Raydikalx | D3ABDB
+- name: US 🇺🇸 | @Raydikalx | 726D2F
   type: vmess
-  server: 66.163.125.149
+  server: 104.247.222.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: CA 🇨🇦 | @Raydikalx | 91E816
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: US 🇺🇸 | @Raydikalx | AA6297
+  type: vmess
+  server: 68.67.199.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: US 🇺🇸 | @Raydikalx | 09E69B
+  type: vmess
+  server: 68.67.199.125
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -248,10 +241,10 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: US 🇺🇸 | @Raydikalx | 27FA1D
+- name: US 🇺🇸 | @Raydikalx | 517BD7
   type: vmess
-  server: 169.197.140.227
-  port: 1270
+  server: 45.86.49.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -262,32 +255,31 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - US 🇺🇸 | @Raydikalx | 1EC63A
-  - US 🇺🇸 | @Raydikalx | 977030
-  - CA 🇨🇦 | @Raydikalx | B0999D
-  - US 🇺🇸 | @Raydikalx | E221C8
-  - US 🇺🇸 | @Raydikalx | 16C9D1
-  - US 🇺🇸 | @Raydikalx | C43F8F
-  - US 🇺🇸 | @Raydikalx | 08B566
-  - US 🇺🇸 | @Raydikalx | A4CB7B
-  - GB 🇬🇧 | @Raydikalx | FA39A1
-  - US 🇺🇸 | @Raydikalx | FC978E
-  - US 🇺🇸 | @Raydikalx | 6567EC
-  - US 🇺🇸 | @Raydikalx | 3FE928
-  - US 🇺🇸 | @Raydikalx | 1CDED2
-  - US 🇺🇸 | @Raydikalx | 216301
-  - CA 🇨🇦 | @Raydikalx | 9D03F4
-  - CA 🇨🇦 | @Raydikalx | 3ADBBD
-  - US 🇺🇸 | @Raydikalx | 2DCB95
-  - US 🇺🇸 | @Raydikalx | 9EC9B4
-  - US 🇺🇸 | @Raydikalx | 57B4E8
-  - US 🇺🇸 | @Raydikalx | AFB3C9
-  - US 🇺🇸 | @Raydikalx | C45143
-  - US 🇺🇸 | @Raydikalx | F2583B
-  - CA 🇨🇦 | @Raydikalx | 4179ED
-  - US 🇺🇸 | @Raydikalx | 9F829F
-  - US 🇺🇸 | @Raydikalx | D3ABDB
-  - US 🇺🇸 | @Raydikalx | 27FA1D
+  - US 🇺🇸 | @Raydikalx | A62EFE
+  - CA 🇨🇦 | @Raydikalx | DE91FB
+  - CA 🇨🇦 | @Raydikalx | 491775
+  - US 🇺🇸 | @Raydikalx | 53A4E5
+  - CA 🇨🇦 | @Raydikalx | 82D4EF
+  - US 🇺🇸 | @Raydikalx | 8FBB0C
+  - US 🇺🇸 | @Raydikalx | 964397
+  - US 🇺🇸 | @Raydikalx | 497A34
+  - US 🇺🇸 | @Raydikalx | 9DD527
+  - CA 🇨🇦 | @Raydikalx | 042562
+  - GB 🇬🇧 | @Raydikalx | 890220
+  - GB 🇬🇧 | @Raydikalx | 84D27D
+  - US 🇺🇸 | @Raydikalx | E396D4
+  - US 🇺🇸 | @Raydikalx | 3145D2
+  - US 🇺🇸 | @Raydikalx | 58F63F
+  - US 🇺🇸 | @Raydikalx | F15BB7
+  - US 🇺🇸 | @Raydikalx | 6FB0E6
+  - GB 🇬🇧 | @Raydikalx | 4522CA
+  - US 🇺🇸 | @Raydikalx | 1F0ADD
+  - CA 🇨🇦 | @Raydikalx | 70CFC2
+  - US 🇺🇸 | @Raydikalx | 726D2F
+  - CA 🇨🇦 | @Raydikalx | 91E816
+  - US 🇺🇸 | @Raydikalx | AA6297
+  - US 🇺🇸 | @Raydikalx | 09E69B
+  - US 🇺🇸 | @Raydikalx | 517BD7
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
